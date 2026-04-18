@@ -55,9 +55,19 @@ try {
     Object.defineProperty(navigator, 'languages', { get: () => ['en', 'en-US'], configurable: true });
 } catch(e) {}
 
+/* REQUIRED UNITY/YG STUBS */
+var initYSDK = true;
 var initGame = false;
 var isVisibility = true;
 var isPausedGame = false;
+
+var cloudSaves = NO_DATA;
+var paymentsData = NO_DATA;
+var playerData = NO_DATA;
+
+var player = null;
+var payments = null;
+var ysdk = {};
 
 var environmentData = JSON.stringify({
     language:'en', domain:'com', deviceType:'desktop',
